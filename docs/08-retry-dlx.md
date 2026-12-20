@@ -1,6 +1,6 @@
 # 08 · Retry, TTL và dead lettering
 
-[Danh mục](README.md) · [Xác nhận và chống trùng](06-reliable-communication.md)
+[Danh mục](README.md) · [Xác nhận và chống trùng](06-reliable-communication.md) · [07 · RPC và timeout](07-rpc.md)
 
 **Dùng khi** consumer có thể gặp lỗi tạm thời hoặc tin sai định dạng. Nếu liên tục đưa cùng một tin lỗi về đầu queue, worker có thể tốn tài nguyên mà không xử lý được tin mới.
 

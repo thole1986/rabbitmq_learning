@@ -1,6 +1,6 @@
 # 06 · Reliable communication — gửi và xử lý tin khi có lỗi
 
-[Danh mục](README.md) · [Xử lý tin lỗi](08-retry-dlx.md)
+[Danh mục](README.md) · [07 · RPC](07-rpc.md) · [Xử lý tin lỗi](08-retry-dlx.md)
 
 Giả sử mỗi phản ánh phải tạo một hồ sơ trong cơ sở dữ liệu. Hãy xét riêng từng chặng vì mỗi tín hiệu chỉ xác nhận một phần của quá trình.
 

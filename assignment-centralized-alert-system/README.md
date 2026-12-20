@@ -31,7 +31,7 @@ RABBITMQ_DEFAULT_USER=demo_user
 RABBITMQ_DEFAULT_PASS=demo_password
 ```
 
-Nếu RabbitMQ đã có tài khoản, dùng thông tin đăng nhập hiện tại của broker. Giữ file `.env` riêng tư. Hàm `connect_async()` đọc hai biến trên để kết nối tới `localhost`.
+Nếu RabbitMQ đã có tài khoản, dùng thông tin đăng nhập hiện tại của broker. Giữ file `.env` riêng tư. Với cluster, đặt `RABBITMQ_ENV_FILE` trong cả hai terminal theo [hướng dẫn chọn cấu hình](../README.md#đổi-giữa-một-broker-và-cluster) rồi chuyển đến bước 3. Bạn cũng có thể chạy trực tiếp `uv run python assignment-centralized-alert-system/central_system.py` từ thư mục gốc.
 
 ## 2. Khởi động RabbitMQ
 

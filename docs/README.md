@@ -8,10 +8,12 @@
 | Chọn đích theo mã chính xác? | [04 · Direct exchange](04-direct-exchange.md) |
 | Lọc theo quận, sự cố và mức độ? | [05 · Pattern-based routing với topic exchange](05-topic-exchange.md) |
 | Làm sao phát hiện mất tin và xử lý trùng? | [06 · Reliable communication](06-reliable-communication.md) |
-| Cần kết quả cho từng yêu cầu? | [07 · RPC](07-rpc.md) |
+| Làm sao ghép đúng phản hồi khi nhiều lời gọi cùng chờ kết quả? | [07 · RPC qua ví dụ tính giai thừa và tra cứu hồ sơ](07-rpc.md) |
 | Tin lỗi nên đi đâu? | [08 · Retry, TTL và dead lettering](08-retry-dlx.md) |
 
 Exchange quyết định nơi nhận. Cơ chế xác nhận và thử lại có thể dùng cùng mọi kiểu định tuyến. RPC quy định cách hai ứng dụng hỏi và trả lời qua message.
+
+**Thực hành RPC** dùng [client và server có sẵn](../rpc-remote-procedure-call/README.md). Mở hai terminal tại thư mục gốc và làm theo [bài 07](07-rpc.md) để gọi `Fact(5)`, quan sát hai mã `correlation_id` trên cùng một queue trả lời và thử dừng server. Khung `routing_lab.py` bên dưới chỉ dùng cho các bài 02–05.
 
 ## Chạy các bài 02–05
 

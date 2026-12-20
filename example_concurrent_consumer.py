@@ -2,9 +2,10 @@
 import asyncio
 import json
 
-import aio_pika
 from aio_pika import Message, DeliveryMode
 from aio_pika.exceptions import DeliveryError
+
+from rabbitmq_config import connect_async
 
 
 async def publish_event(
@@ -52,9 +53,7 @@ async def publish_event(
 
 
 async def main():
-    connection = await aio_pika.connect_robust(
-        "amqp://guest:guest@localhost/"
-    )
+    connection = await connect_async()
 
     async with connection:
         channel = await connection.channel(

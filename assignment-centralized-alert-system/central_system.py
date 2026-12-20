@@ -1,5 +1,13 @@
 import asyncio
 
+if not __package__:
+    import sys
+    from pathlib import Path
+
+    folder = Path(__file__).resolve().parent
+    sys.path.insert(0, str(folder.parent))
+    __package__ = folder.name
+
 from rabbitmq_config import connect_async
 from . import QUEUE_NAME
 
