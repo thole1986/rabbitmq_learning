@@ -1,0 +1,8 @@
+Assignment: Centralized Alert System
+Consider the following scenario - there is an centralized alert system deployed in a city. The citizens of that city can send an alert message to the centralize system, using a mobile app.
+
+
+
+Write a program for the centralized alert system, that waits continuously for the alert messages on its queue. Whenever, it receives a message, it displays the alert message on its output screen.
+
+Write another program to simulate the mobile app, which sends an alert message to the centralized alert system message queue and stops.

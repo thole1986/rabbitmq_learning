@@ -1,0 +1,24 @@
+Assignment: Centralized Alert System
+Here, we extend the assignment from previous section. In the last section, you created one centralized alert system that waited for the message on its queue and printed the incoming message on its screen.
+
+Now, let's say we have a few operators working in the centralized alert center. These operator have their own mobile apps.
+
+Centralized system is connected to a broadcast exchange.
+
+Whenever the centralized system process received the message from the citizens on its queue, it forwards the message to the broadcast exchange.
+
+The operators are connected to the broadcast exchange, using their own queue. They all receive the alert messag on their respective mobile app.
+
+
+
+Update the centralized alert system, created in previous section -
+
+To broadcast the incoming message instead of printing it on the screen.
+
+
+
+Write the operator program, that receive the message on its queue and prints the message on its output window.
+
+
+
+Run 3 instances of operator program, and check if an alert message is sent by the citizen program, it is received by all operator programs.

@@ -1,0 +1,42 @@
+Assignment: Centralized Alert System
+In this assignment, we will further update the centralized alert system, created so far.
+
+
+
+In the last lecture, the centralized system was updated to send the different categories of the messages to different operators.
+
+
+
+Now, lets allow the citizen to specify the priority (Low, Med or High) in the message along with the category (Alert, Suggestion or Complaint), e.g.
+
+
+
+"Alert: High: There is a fire at ... place"
+
+"Suggestion: Low: The quality of street lights should be improved at ... place"
+
+"Complaint: High:  The electricity is not operational at ... place"
+
+
+
+Update the Centralized system code to use topic exchange.
+
+
+
+Update the operator code such that --
+
+a. Operator1 receives all High Priority messages irrespective of Category
+
+b. Operator2 receives all Alert messages irrespective of Priority.
+
+c. Operator3 receives all High Priority Complaints.
+
+d. Add another Operator i.e. operator 4 that receives all messages.
+
+
+
+All the operator write the incoming messages on their queue(s) to the standard output window.
+
+
+
+Test the above by sending random combination of Category and Priority messages and check, if they are received by the correct operators.

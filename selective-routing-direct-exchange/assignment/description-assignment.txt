@@ -1,0 +1,32 @@
+Assignment: Centralized Alert System
+Now, lets further modify the centralized system, we have been creating so far.
+
+
+
+In the last section, you created a centralized system that waits for the alert message from the citizens, and routes them to all the operators.
+
+
+
+Now, modify the system as follows:
+
+
+
+a. Allow the citizen to send three categories of messages (Alert/Suggestion/Complaint). The categoy is determined from the sent text, e.g.
+
+"Alert: There is a fire at ... place"
+
+"Suggestion: The quality of street lights should be improved at ... place"
+
+"Complaint: The electricity is not operational at ... place"
+
+
+
+b. Update the Centralized System to selective routing of the message, based on the extracted category of the incoming message. It sends different to different queues. 
+
+
+
+Run 3 instances of operators, where operator 1 is interested only for Alert messages, operator2 gets "Suggestion" messages, and operator 3 gets "Complaint" messages. All operators jus output these messages on their respective output window.
+
+
+
+Run the citizen program to randomly send different categories of messages, and check the messages are received by correct operator(s).
